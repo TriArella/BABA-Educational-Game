@@ -1,0 +1,47 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 0
+    path: Assets/Scenes/SampleScene.unity
+    guid: 8c9cfa26abfee488c85f1582747f6a02
+  - enabled: 0
+    path: Assets/Reward Bermain Scene.unity
+    guid: e8699c2286f79ef40b362677eb58750f
+  - enabled: 0
+    path: Assets/baba.unity
+    guid: 7b41fea55e12bcb4895cd73ed6aa2477
+  - enabled: 1
+    path: Assets/SplashScreen.unity
+    guid: e093a68352068a4458b62d06859b1a5c
+  - enabled: 1
+    path: Assets/MainMenu.unity
+    guid: 9716e8228741ed34ca12977923111049
+  - enabled: 1
+    path: Assets/MenuScene.unity
+    guid: 9f0056558cd2d744da8a5a8c7bbb7cf2
+  - enabled: 1
+    path: Assets/PanduanBermain.unity
+    guid: ce39cbd39750ea5469bde3cc411c0ccb
+  - enabled: 1
+    path: Assets/PanduanBelajar.unity
+    guid: b36b423a4c210274ba22b11407425eed
+  - enabled: 1
+    path: Assets/GameScene.unity
+    guid: a7d29f7541e5d0440a3d54c9a4078d22
+  - enabled: 1
+    path: Assets/Reward Scene.unity
+    guid: 01a48c4033fab0c4eb12c6b925c4bd93
+  - enabled: 1
+    path: Assets/BelajarScene.unity
+    guid: efc5906d2171f11479cb2544f7443b08
+  - enabled: 1
+    path: Assets/Reward Belajar Scene.unity
+    guid: 054ab3a4a6925f74ba66019f746c767c
+  - enabled: 1
+    path: Assets/AdminStatsScene.unity
+    guid: 976bb88223f387f429d5eee510830b63
+  m_configObjects: {}
